@@ -1,0 +1,84 @@
+{
+  "version": 2,
+  "app": "SonicKeyframe",
+  "exportTime": "2026-10-29 22:30:00",
+  "eqMode": "GRAPHIC",
+  "geqQFactor": 0.85,
+  "engineActive": true,
+  "settings": {
+    "engineActive": true,
+    "limiterThreshold": -3.0
+  },
+  "graphicKeyframes": [
+    {
+      "volume": 0,
+      "preset": {
+        "id": "k90pm-v0",
+        "name": "小音量均衡",
+        "bands": [
+          { "freq": 31, "gain": 5.0, "q": 0.7, "type": "PEAKING", "enabled": true },
+          { "freq": 62, "gain": 4.0, "q": 0.6, "type": "PEAKING", "enabled": true },
+          { "freq": 125, "gain": 3.0, "q": 0.7, "type": "PEAKING", "enabled": true },
+          { "freq": 250, "gain": 0.5, "q": 1.0, "type": "PEAKING", "enabled": true },
+          { "freq": 500, "gain": 1.0, "q": 1.2, "type": "PEAKING", "enabled": true },
+          { "freq": 1000, "gain": 1.5, "q": 1.2, "type": "PEAKING", "enabled": true },
+          { "freq": 2000, "gain": 1.5, "q": 1.0, "type": "PEAKING", "enabled": true },
+          { "freq": 4000, "gain": 0.0, "q": 1.0, "type": "PEAKING", "enabled": true },
+          { "freq": 8000, "gain": 1.0, "q": 1.0, "type": "PEAKING", "enabled": true },
+          { "freq": 16000, "gain": 1.5, "q": 1.0, "type": "PEAKING", "enabled": true }
+        ]
+      }
+    },
+    {
+      "volume": 50,
+      "preset": {
+        "id": "k90pm-v50",
+        "name": "50%均衡主挡",
+        "bands": [
+          { "freq": 31, "gain": 3.0, "q": 0.7, "type": "PEAKING", "enabled": true },
+          { "freq": 62, "gain": 2.0, "q": 0.6, "type": "PEAKING", "enabled": true },
+          { "freq": 125, "gain": 2.5, "q": 0.7, "type": "PEAKING", "enabled": true },
+          { "freq": 250, "gain": -1.5, "q": 1.0, "type": "PEAKING", "enabled": true },
+          { "freq": 500, "gain": 0.5, "q": 1.2, "type": "PEAKING", "enabled": true },
+          { "freq": 1000, "gain": 1.0, "q": 1.2, "type": "PEAKING", "enabled": true },
+          { "freq": 2000, "gain": 1.0, "q": 1.0, "type": "PEAKING", "enabled": true },
+          { "freq": 4000, "gain": -1.0, "q": 1.0, "type": "PEAKING", "enabled": true },
+          { "freq": 8000, "gain": 0.5, "q": 1.0, "type": "PEAKING", "enabled": true },
+          { "freq": 16000, "gain": 1.0, "q": 1.0, "type": "PEAKING", "enabled": true }
+        ]
+      }
+    },
+    {
+      "volume": 100,
+      "preset": {
+        "id": "k90pm-v100",
+        "name": "大音量防破",
+        "bands": [
+          { "freq": 31, "gain": 0.5, "q": 0.7, "type": "PEAKING", "enabled": true },
+          { "freq": 62, "gain": 0.5, "q": 0.6, "type": "PEAKING", "enabled": true },
+          { "freq": 125, "gain": 1.0, "q": 0.7, "type": "PEAKING", "enabled": true },
+          { "freq": 250, "gain": -1.5, "q": 1.0, "type": "PEAKING", "enabled": true },
+          { "freq": 500, "gain": 0.0, "q": 1.2, "type": "PEAKING", "enabled": true },
+          { "freq": 1000, "gain": 0.5, "q": 1.2, "type": "PEAKING", "enabled": true },
+          { "freq": 2000, "gain": 0.5, "q": 1.0, "type": "PEAKING", "enabled": true },
+          { "freq": 4000, "gain": -1.5, "q": 1.0, "type": "PEAKING", "enabled": true },
+          { "freq": 8000, "gain": 0.0, "q": 1.0, "type": "PEAKING", "enabled": true },
+          { "freq": 16000, "gain": 0.5, "q": 1.0, "type": "PEAKING", "enabled": true }
+        ]
+      }
+    }
+  ],
+  "parametricKeyframes": [],
+  "limiterConfig": {
+    "enabled": true,
+    "inUse": true,
+    "linkGroup": 0,
+    "attackTime": 1.5,
+    "releaseTime": 80.0,
+    "ratio": 12.0,
+    "threshold": -3.0,
+    "postGain": 0.0
+  },
+  "slot_key": "phone",
+  "device_name": "Redmi K90 Pro Max"
+}
