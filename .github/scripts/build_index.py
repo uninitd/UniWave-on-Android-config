@@ -12,6 +12,9 @@ from pathlib import Path
 
 ROOT = Path(os.environ.get("CONFIG_REPO_ROOT", ".")).resolve()
 OUT_FILE = ROOT / "index.json"
+DEFAULT_SUBMIT_GATEWAYS = [
+    "https://purple-rice-6988.zhky86tp8n.workers.dev/submit",
+]
 SAMPLE_COUNT = 32
 SAMPLE_RATE = 48000.0
 MAX_SUPPORTED_VERSION = 9
@@ -83,14 +86,20 @@ def biquad_db(freq: float, fc: float, gain: float, q: float, ftype: str) -> floa
     return 20.0 * math.log10(max(mag, 1e-9))
 
 
+def resolve_submit_gateways() -> list[str]:
+    raw = os.environ.get("SUBMIT_GATEWAYS", "").strip() or os.environ.get("SUBMIT_GATEWAY_URL", "").strip()
+    candidates = [item.strip() for item in raw.split(",") if item.strip()] if raw else list(DEFAULT_SUBMIT_GATEWAYS)
+    return [u for u in candidates if u.startswith("https://") and "example.com" not in u.lower()]
+
+
 def eval_graphic(bands: list[dict], freqs: list[float]) -> list[float]:
     active = sorted(
-        [b for b in bands if b.get("enabled", True) and "frequency" in b],
-        key=lambda x: float(x["frequency"]),
+        [b for b in bands if b.get("enabled", True) and ("freq" in b or "frequency" in b)],
+        key=lambda x: float(x.get("freq", x.get("frequency", 0.0))),
     )
     if not active:
         return [0.0] * len(freqs)
-    log_c = [math.log10(max(10.0, float(b["frequency"]))) for b in active]
+    log_c = [math.log10(max(10.0, float(b.get("freq", b.get("frequency", 10.0))))) for b in active]
     gains = [max(-40.0, min(40.0, float(b.get("gain", 0.0)))) for b in active]
     out: list[float] = []
     for f in freqs:
@@ -218,6 +227,7 @@ def build() -> None:
         "schemaVersion": 1,
         "updatedAt": datetime.now(timezone.utc).isoformat().replace("+00:00", "Z"),
         "commit": git_head_sha(),
+        "submitGateways": resolve_submit_gateways(),
         "profiles": profiles,
     }
     OUT_FILE.write_text(json.dumps(output, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
