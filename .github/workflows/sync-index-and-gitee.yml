@@ -23,6 +23,8 @@ jobs:
           python-version: "3.12"
 
       - name: Build index.json & validate profiles
+        env:
+          SUBMIT_GATEWAYS: ${{ vars.SUBMIT_GATEWAYS }}
         run: python3 .github/scripts/build_index.py
 
       - name: Commit index.json if changed
