@@ -1,0 +1,695 @@
+{
+  "version": 9,
+  "app": "SonicKeyframe",
+  "eqMode": "GRAPHIC",
+  "masterGain": -4.5,
+  "geqQFactor": 0.8500000238418579,
+  "linearGeq": false,
+  "volumeCalibration": {
+    "method": "manual_ranges",
+    "enabled": false,
+    "device": "",
+    "route": "",
+    "maxIndex": 0,
+    "regions": []
+  },
+  "equalLoudnessConfig": {
+    "method": "iso226_2023",
+    "enabled": false,
+    "referenceVolumePercent": 75,
+    "referencePhon": 80,
+    "strengthPercent": 100,
+    "attenuateAboveReference": false
+  },
+  "postEqConfig": {
+    "enabled": false,
+    "bands": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "balanceBands": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "applyReverbIrsEq": false,
+    "orbit": {
+      "enabled": false,
+      "periodSeconds": 12,
+      "strength": 0.6000000238418579,
+      "direction": "CLOCKWISE"
+    },
+    "speakerAdaptation": {
+      "enabled": false,
+      "deviceId": "",
+      "sourceId": "",
+      "sourceName": "",
+      "targetId": "",
+      "targetName": "",
+      "strength": 0.6000000238418579
+    },
+    "headphoneAdaptation": {
+      "enabled": false,
+      "sourceId": "",
+      "sourceName": "",
+      "targetId": "autoeq",
+      "targetName": "",
+      "strength": 1,
+      "preampDb": 0
+    },
+    "dolbyFactoryAoOverlay": true,
+    "lowCut": {
+      "enabled": false,
+      "cutoffHz": 80,
+      "slopeDbPerOct": 12
+    },
+    "irsEqBands": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "graphicKeyframes": [
+    {
+      "volume": 15,
+      "preset": {
+        "id": "32cd9193-fd56-42db-b25e-1b5290f50d18",
+        "name": "EarFeel i7 Bass Vol 15%",
+        "bands": [
+          {
+            "freq": 31,
+            "gain": 5.5,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 62,
+            "gain": 6.5,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 125,
+            "gain": 4,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 250,
+            "gain": -2,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 500,
+            "gain": -1,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 1000,
+            "gain": 0,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 2000,
+            "gain": 0.5,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 4000,
+            "gain": 1,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 8000,
+            "gain": -0.5,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 16000,
+            "gain": 1,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          }
+        ]
+      }
+    },
+    {
+      "volume": 30,
+      "preset": {
+        "id": "a1cd8314-ee2a-48ad-ba88-5f39657c17f0",
+        "name": "EarFeel i7 Bass Vol 30%",
+        "bands": [
+          {
+            "freq": 31,
+            "gain": 5,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 62,
+            "gain": 6,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 125,
+            "gain": 3.5,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 250,
+            "gain": -2,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 500,
+            "gain": -1,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 1000,
+            "gain": 0,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 2000,
+            "gain": 0.5,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 4000,
+            "gain": 1,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 8000,
+            "gain": -1,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 16000,
+            "gain": 0.5,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          }
+        ]
+      }
+    },
+    {
+      "volume": 60,
+      "preset": {
+        "id": "70cb42f3-8bc9-4d1f-bb96-9e41d15cd392",
+        "name": "EarFeel i7 Bass Vol 60%",
+        "bands": [
+          {
+            "freq": 31,
+            "gain": 4.5,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 62,
+            "gain": 5,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 125,
+            "gain": 3,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 250,
+            "gain": -2,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 500,
+            "gain": -1,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 1000,
+            "gain": 0,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 2000,
+            "gain": 0.5,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 4000,
+            "gain": 1,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 8000,
+            "gain": -1,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 16000,
+            "gain": 0.5,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          }
+        ]
+      }
+    },
+    {
+      "volume": 90,
+      "preset": {
+        "id": "d68e06fb-a53e-4da2-857d-ac9932373cc8",
+        "name": "EarFeel i7 Bass Vol 90%",
+        "bands": [
+          {
+            "freq": 31,
+            "gain": 3.5,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 62,
+            "gain": 4,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 125,
+            "gain": 2.5,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 250,
+            "gain": -1.5,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 500,
+            "gain": -0.5,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 1000,
+            "gain": 0,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 2000,
+            "gain": 0.5,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 4000,
+            "gain": 0.5,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 8000,
+            "gain": -1.5,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 16000,
+            "gain": 0,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          }
+        ]
+      }
+    }
+  ],
+  "parametricKeyframes": [],
+  "mbcConfig": {
+    "bands": [
+      {
+        "enabled": true,
+        "cutoff": 250,
+        "ratio": 2,
+        "preGain": 0,
+        "postGain": 0.5,
+        "threshold": -18,
+        "attack": 5,
+        "release": 100,
+        "knee": 0,
+        "noiseGate": -90,
+        "expander": 1
+      },
+      {
+        "enabled": false,
+        "cutoff": 2000,
+        "ratio": 1,
+        "preGain": 0,
+        "postGain": 0,
+        "threshold": -20,
+        "attack": 3,
+        "release": 60,
+        "knee": 0,
+        "noiseGate": -90,
+        "expander": 1
+      },
+      {
+        "enabled": false,
+        "cutoff": 8000,
+        "ratio": 1,
+        "preGain": 0,
+        "postGain": 0,
+        "threshold": -20,
+        "attack": 3,
+        "release": 60,
+        "knee": 0,
+        "noiseGate": -90,
+        "expander": 1
+      },
+      {
+        "enabled": false,
+        "cutoff": 20000,
+        "ratio": 1,
+        "preGain": 0,
+        "postGain": 0,
+        "threshold": -20,
+        "attack": 3,
+        "release": 60,
+        "knee": 0,
+        "noiseGate": -90,
+        "expander": 1
+      }
+    ]
+  },
+  "dapConfig": {
+    "globalBypassDp": true,
+    "vbEnabled": false,
+    "vbMode": 1,
+    "vbStrength": 0,
+    "vbHarmonics": 0,
+    "vbLowCutoff": 40,
+    "vbHighCutoff": 160,
+    "vbSlope": 0,
+    "vbBlend": 10,
+    "vbRolloff": 0,
+    "vbhg": [
+      -32,
+      -144,
+      -192,
+      -2080
+    ],
+    "vbStartVolume": 0,
+    "vbEndVolume": 100,
+    "bbEnabled": false,
+    "bbGain": 48,
+    "bbCutoff": 400,
+    "bbWidth": 16,
+    "deEnabled": false,
+    "deAmount": 6,
+    "deDucking": 0,
+    "surrEnabled": false,
+    "surrBoost": 64,
+    "surrDiffuse": 0,
+    "svm": 1,
+    "hvm": 1,
+    "aoEnabled": false,
+    "aoLinked": true,
+    "aoLeftBands": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "aoRightBands": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "dvlEnabled": false,
+    "dvlAmount": 7,
+    "dvlInTargetDb": -20,
+    "dvlOutTargetDb": -20,
+    "dvlCompEnabled": false,
+    "mbdrcEnabled": false,
+    "mbdrcBands": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "mbdrcProfile": 0,
+    "mbdrcAttackTime": 50,
+    "mbdrcReleaseTime": 60,
+    "dapLimiterEnabled": false,
+    "dapPeakLimiterDb": -0.5199999809265137,
+    "dapVolmaxBoostDb": 0,
+    "dapRegulatorOverdriveDb": 0,
+    "regStressAmount": 0,
+    "preEqDirect": false,
+    "nativeGeqEnabled": false,
+    "nativeGeqBands": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "colorOsConfig": {
+    "enabled": false,
+    "vbEnabled": true,
+    "vbStrength": 3,
+    "vitrEnabled": false,
+    "vitrStrength": 70,
+    "deEnabled": false,
+    "deStrength": 60,
+    "dymEqEnabled": false,
+    "dymEqStrength": 50
+  },
+  "vivoConfig": {
+    "enabled": false,
+    "vbEnabled": true,
+    "vbStrength": 3,
+    "spEnabled": true,
+    "globalMediaEnabled": true,
+    "globalGameEnabled": true,
+    "dynamicSessionEnabled": true,
+    "enhanceEnabled": false,
+    "surround": 20,
+    "soundField": 25,
+    "voice": 10,
+    "footstep": 0,
+    "bass": 20
+  },
+  "bydSpeedEqConfig": {
+    "enabled": false,
+    "simulateSpeed": false,
+    "simulatedSpeedKmh": 0,
+    "qFactor": 0.8500000238418579,
+    "linearGeq": false,
+    "keyframes": []
+  },
+  "limiterConfig": {
+    "inUse": true,
+    "enabled": true,
+    "linkGroup": 0,
+    "attackTime": 1,
+    "releaseTime": 60,
+    "ratio": 10,
+    "threshold": -1,
+    "postGain": 0
+  },
+  "adspSpatialConfig": {
+    "enabled": true,
+    "preEqDirect": false,
+    "spatialProfile": 0,
+    "vbEnabled": false,
+    "beEnabled": false,
+    "stereoWidening": 0,
+    "dialogEnhancer": 0,
+    "volumeLeveler": false,
+    "ieqPreset": 2,
+    "ieqAmount": 0,
+    "geqBassDb": 0,
+    "geqMidDb": 0,
+    "geqTrebleDb": 0
+  },
+  "hapticConfig": {
+    "enabled": false,
+    "autoFollow": true,
+    "targetSessionId": -1,
+    "highCutHz": 140,
+    "delayMs": 0,
+    "inputMode": "PRIVILEGED_LOOPBACK",
+    "outputMode": "RICHTAP_DYNAMIC",
+    "triggerThresholdDb": -40,
+    "intensity": 1,
+    "richTapDoubleFreq": false
+  },
+  "portraitMonoConfig": {
+    "enabled": false,
+    "debounceMs": 350,
+    "onlyWhenPlaying": false
+  },
+  "reverbConfig": {
+    "enabled": false,
+    "autoFollow": true,
+    "targetSessionId": -1,
+    "roomLevel": -200,
+    "roomHFLevel": -100,
+    "decayTime": 2200,
+    "decayHFRatio": 850,
+    "reflectionsLevel": -800,
+    "reflectionsDelay": 15,
+    "reverbLevel": 0,
+    "reverbDelay": 20,
+    "diffusion": 1000,
+    "density": 1000,
+    "activePresetName": "默认出厂",
+    "lastImportedFileName": ""
+  },
+  "plazaMeta": {
+    "name": "Rose Earfeel i7 (Muse Ai調整版)",
+    "author": "AuNight",
+    "device": "Rose Earfeel i7",
+    "tags": [],
+    "description": "增強低頻 略微削減高頻"
+  }
+}
