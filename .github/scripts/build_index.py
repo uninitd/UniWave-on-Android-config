@@ -230,6 +230,9 @@ def build() -> None:
         "submitGateways": resolve_submit_gateways(),
         "profiles": profiles,
     }
+    gh_client_id = os.environ.get("GITHUB_OAUTH_CLIENT_ID", "").strip()
+    if gh_client_id:
+        output["githubClientId"] = gh_client_id
     OUT_FILE.write_text(json.dumps(output, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     print(f"Generated {OUT_FILE} with {len(profiles)} profile(s).")
 
