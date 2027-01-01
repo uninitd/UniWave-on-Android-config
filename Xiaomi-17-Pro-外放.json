@@ -1,0 +1,827 @@
+{
+  "version": 10,
+  "app": "SonicKeyframe",
+  "eqMode": "GRAPHIC",
+  "masterGain": -2,
+  "geqQFactor": 0.8999999761581421,
+  "linearGeq": false,
+  "volumeCalibration": {
+    "method": "manual_ranges",
+    "enabled": false,
+    "device": "Xiaomi\/dada",
+    "route": "speaker",
+    "maxIndex": 150,
+    "regions": [
+      {
+        "id": "9372738c-2473-44b4-8777-ec7d910abce3",
+        "startIndex": 15,
+        "endIndex": 17,
+        "strengthDb": 3,
+        "featherSteps": 8
+      }
+    ]
+  },
+  "equalLoudnessConfig": {
+    "method": "iso226_2023",
+    "enabled": true,
+    "referenceVolumePercent": 80,
+    "referencePhon": 85,
+    "strengthPercent": 58,
+    "attenuateAboveReference": true
+  },
+  "postEqConfig": {
+    "enabled": true,
+    "schemaVersion": 3,
+    "global": {
+      "mode": "GEQ",
+      "lastStandardMode": "GEQ",
+      "geq": {
+        "bands": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "q": 1,
+        "linear": false
+      },
+      "peq": [],
+      "dolbyAoGeq": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "left": {
+      "mode": "GEQ",
+      "lastStandardMode": "GEQ",
+      "geq": {
+        "bands": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "q": 1,
+        "linear": false
+      },
+      "peq": [],
+      "dolbyAoGeq": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "right": {
+      "mode": "GEQ",
+      "lastStandardMode": "GEQ",
+      "geq": {
+        "bands": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "q": 1,
+        "linear": false
+      },
+      "peq": [],
+      "dolbyAoGeq": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "applyReverbIrsEq": false,
+    "orbit": {
+      "enabled": false,
+      "periodSeconds": 12,
+      "strength": 0,
+      "direction": "CLOCKWISE"
+    },
+    "speakerAdaptation": {
+      "enabled": false,
+      "deviceId": "Xiaomi\/dada",
+      "sourceId": "phone:13472",
+      "sourceName": "Xiaomi 17 Pro",
+      "targetId": "custom:burmester_like",
+      "targetName": "Burmester 风格 (温暖\/饱满)",
+      "strength": 0.550000011920929
+    },
+    "headphoneAdaptation": {
+      "enabled": false,
+      "sourceId": "",
+      "sourceName": "",
+      "targetId": "autoeq",
+      "targetName": "",
+      "strength": 1,
+      "preampDb": 0
+    },
+    "dolbyFactoryAoOverlay": true,
+    "lowCut": {
+      "enabled": true,
+      "cutoffHz": 100,
+      "slopeDbPerOct": 12
+    },
+    "splitOrientation": false,
+    "irsEqBands": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "graphicKeyframes": [
+    {
+      "volume": 20,
+      "preset": {
+        "id": "a1cfafcc-8cab-48b2-8ac6-53f1052d501f",
+        "name": "Vol 20%",
+        "bands": [
+          {
+            "freq": 31,
+            "gain": -3,
+            "q": 0.800000011920929,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 62,
+            "gain": -1.5,
+            "q": 0.800000011920929,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 125,
+            "gain": 1.2000000476837158,
+            "q": 0.800000011920929,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 250,
+            "gain": 0.800000011920929,
+            "q": 0.8999999761581421,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 500,
+            "gain": -0.30000001192092896,
+            "q": 0.8999999761581421,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 1000,
+            "gain": 0.800000011920929,
+            "q": 0.8999999761581421,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 2000,
+            "gain": 2,
+            "q": 1,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 4000,
+            "gain": 1.600000023841858,
+            "q": 1,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 8000,
+            "gain": 1.2000000476837158,
+            "q": 0.800000011920929,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 16000,
+            "gain": 0.800000011920929,
+            "q": 0.800000011920929,
+            "type": "PEAKING",
+            "enabled": true
+          }
+        ]
+      }
+    },
+    {
+      "volume": 50,
+      "preset": {
+        "id": "98e5f1f4-a64d-497d-a5a0-40c006d3e8fe",
+        "name": "Vol 50%",
+        "bands": [
+          {
+            "freq": 31,
+            "gain": -3,
+            "q": 0.800000011920929,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 62,
+            "gain": -1.5,
+            "q": 0.800000011920929,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 125,
+            "gain": 1,
+            "q": 0.800000011920929,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 250,
+            "gain": 0.6000000238418579,
+            "q": 0.8999999761581421,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 500,
+            "gain": -0.30000001192092896,
+            "q": 0.8999999761581421,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 1000,
+            "gain": 0.699999988079071,
+            "q": 0.8999999761581421,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 2000,
+            "gain": 1.7999999523162842,
+            "q": 1,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 4000,
+            "gain": 1.399999976158142,
+            "q": 1,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 8000,
+            "gain": 1,
+            "q": 0.800000011920929,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 16000,
+            "gain": 0.6000000238418579,
+            "q": 0.800000011920929,
+            "type": "PEAKING",
+            "enabled": true
+          }
+        ]
+      }
+    },
+    {
+      "volume": 80,
+      "preset": {
+        "id": "f0534113-b5f4-4bcc-bbf0-93abdabf9054",
+        "name": "Vol 80%",
+        "bands": [
+          {
+            "freq": 31,
+            "gain": -4,
+            "q": 0.800000011920929,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 62,
+            "gain": -2,
+            "q": 0.800000011920929,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 125,
+            "gain": 0.5,
+            "q": 0.800000011920929,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 250,
+            "gain": 0.20000000298023224,
+            "q": 0.8999999761581421,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 500,
+            "gain": -0.20000000298023224,
+            "q": 0.8999999761581421,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 1000,
+            "gain": 0.6000000238418579,
+            "q": 0.8999999761581421,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 2000,
+            "gain": 1.399999976158142,
+            "q": 1,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 4000,
+            "gain": 1,
+            "q": 1,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 8000,
+            "gain": 0.6000000238418579,
+            "q": 0.800000011920929,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 16000,
+            "gain": 0.30000001192092896,
+            "q": 0.800000011920929,
+            "type": "PEAKING",
+            "enabled": true
+          }
+        ]
+      }
+    }
+  ],
+  "parametricKeyframes": [],
+  "mbcConfig": {
+    "bands": [
+      {
+        "enabled": true,
+        "cutoff": 250,
+        "ratio": 3,
+        "preGain": 0,
+        "postGain": 0,
+        "threshold": -18,
+        "attack": 5,
+        "release": 90,
+        "knee": 6,
+        "noiseGate": -90,
+        "expander": 1
+      },
+      {
+        "enabled": true,
+        "cutoff": 2000,
+        "ratio": 1.5,
+        "preGain": 0,
+        "postGain": 0,
+        "threshold": -20,
+        "attack": 8,
+        "release": 120,
+        "knee": 6,
+        "noiseGate": -90,
+        "expander": 1
+      },
+      {
+        "enabled": true,
+        "cutoff": 8000,
+        "ratio": 2,
+        "preGain": 0,
+        "postGain": 0,
+        "threshold": -22,
+        "attack": 3,
+        "release": 80,
+        "knee": 6,
+        "noiseGate": -90,
+        "expander": 1
+      },
+      {
+        "enabled": false,
+        "cutoff": 20000,
+        "ratio": 1,
+        "preGain": 0,
+        "postGain": 0,
+        "threshold": -20,
+        "attack": 5,
+        "release": 100,
+        "knee": 6,
+        "noiseGate": -90,
+        "expander": 1
+      }
+    ]
+  },
+  "dapConfig": {
+    "globalBypassDp": true,
+    "vbEnabled": true,
+    "vbMode": 3,
+    "vbStrength": 0,
+    "vbHarmonics": 0,
+    "vbLowCutoff": 30,
+    "vbHighCutoff": 253,
+    "vbSlope": 0,
+    "vbBlend": 0,
+    "vbRolloff": 0,
+    "vbhg": [
+      192,
+      -144,
+      -192,
+      -2080
+    ],
+    "vbStartVolume": 0,
+    "vbEndVolume": 100,
+    "bbEnabled": true,
+    "bbGain": 36,
+    "bbCutoff": 320,
+    "bbWidth": 12,
+    "deEnabled": true,
+    "deAmount": 5,
+    "deDucking": 0,
+    "surrEnabled": true,
+    "surrBoost": 38,
+    "surrDiffuse": 8,
+    "svm": 1,
+    "hvm": 1,
+    "aoEnabled": false,
+    "aoLinked": true,
+    "aoLeftBands": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "aoRightBands": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "dvlEnabled": true,
+    "dvlAmount": 5,
+    "dvlInTargetDb": -19,
+    "dvlOutTargetDb": -19,
+    "dvlCompEnabled": false,
+    "mbdrcEnabled": true,
+    "mbdrcBands": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "mbdrcProfile": 2,
+    "mbdrcAttackTime": 35,
+    "mbdrcReleaseTime": 90,
+    "dapLimiterEnabled": true,
+    "dapPeakLimiterDb": -1,
+    "dapVolmaxBoostDb": 0.5,
+    "dapRegulatorOverdriveDb": 1,
+    "regStressAmount": 0,
+    "preEqDirect": true,
+    "preEqVisited": true,
+    "preEqKeyframes": {
+      "12": [
+        0,
+        4.5,
+        5,
+        3,
+        -0.5,
+        -0.3,
+        0.4,
+        0.8,
+        1.2,
+        1.6,
+        1.8,
+        2,
+        2.2,
+        2.2,
+        2.2,
+        2.2,
+        2,
+        1.6,
+        1.2,
+        1
+      ],
+      "20": [
+        0,
+        4,
+        4.6,
+        2.8,
+        -0.5,
+        -0.3,
+        0.4,
+        0.8,
+        1.2,
+        1.6,
+        1.8,
+        2,
+        2.2,
+        2.2,
+        2.2,
+        2.2,
+        2,
+        1.6,
+        1.2,
+        1
+      ],
+      "50": [
+        0,
+        3.2,
+        2.8,
+        2,
+        0,
+        0.1,
+        0.3,
+        0.5,
+        0.7,
+        1,
+        1.2,
+        1.4,
+        1.6,
+        1.6,
+        1.6,
+        1.6,
+        1.4,
+        1.1,
+        0.8,
+        0.6
+      ],
+      "80": [
+        0,
+        1.8,
+        1.4,
+        0.8,
+        0,
+        0,
+        0.1,
+        0.2,
+        0.4,
+        0.7,
+        0.9,
+        1,
+        1.1,
+        1.1,
+        1.1,
+        1,
+        0.8,
+        0.6,
+        0.4,
+        0.3
+      ]
+    },
+    "nativeGeqEnabled": false,
+    "nativeGeqBands": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "colorOsConfig": {
+    "enabled": false,
+    "vbEnabled": true,
+    "vbStrength": 3,
+    "vitrEnabled": false,
+    "vitrStrength": 70,
+    "deEnabled": false,
+    "deStrength": 60,
+    "dymEqEnabled": false,
+    "dymEqStrength": 50
+  },
+  "vivoConfig": {
+    "enabled": false,
+    "vbEnabled": true,
+    "vbStrength": 3,
+    "spEnabled": true,
+    "globalMediaEnabled": true,
+    "globalGameEnabled": true,
+    "dynamicSessionEnabled": true,
+    "enhanceEnabled": false,
+    "surround": 20,
+    "soundField": 25,
+    "voice": 10,
+    "footstep": 0,
+    "bass": 20
+  },
+  "bydSpeedEqConfig": {
+    "enabled": false,
+    "simulateSpeed": false,
+    "simulatedSpeedKmh": 0,
+    "qFactor": 0.8500000238418579,
+    "linearGeq": false,
+    "keyframes": []
+  },
+  "limiterConfig": {
+    "inUse": true,
+    "enabled": true,
+    "linkGroup": 0,
+    "attackTime": 3,
+    "releaseTime": 100,
+    "ratio": 10,
+    "threshold": -2.5,
+    "postGain": 0.800000011920929
+  },
+  "adspSpatialConfig": {
+    "enabled": false,
+    "preEqDirect": false,
+    "spatialProfile": 0,
+    "vbEnabled": false,
+    "beEnabled": false,
+    "stereoWidening": 0,
+    "dialogEnhancer": 0,
+    "volumeLeveler": false,
+    "ieqPreset": 2,
+    "ieqAmount": 0,
+    "geqBassDb": 0,
+    "geqMidDb": 0,
+    "geqTrebleDb": 0
+  },
+  "hapticConfig": {
+    "enabled": false,
+    "autoFollow": true,
+    "targetSessionId": -1,
+    "highCutHz": 250,
+    "delayMs": 0,
+    "inputMode": "VISUALIZER",
+    "outputMode": "RICHTAP_DYNAMIC",
+    "triggerThresholdDb": -64,
+    "intensity": 1.149999976158142,
+    "richTapDoubleFreq": true,
+    "directBypassFilter": false
+  },
+  "portraitMonoConfig": {
+    "enabled": true,
+    "debounceMs": 350,
+    "onlyWhenPlaying": false
+  },
+  "reverbConfig": {
+    "enabled": false,
+    "autoFollow": true,
+    "targetSessionId": -1,
+    "roomLevel": 0,
+    "roomHFLevel": -500,
+    "decayTime": 7000,
+    "decayHFRatio": 600,
+    "reflectionsLevel": -200,
+    "reflectionsDelay": 50,
+    "reverbLevel": 0,
+    "reverbDelay": 60,
+    "diffusion": 1000,
+    "density": 1000,
+    "activePresetName": "洞穴回声",
+    "lastImportedFileName": ""
+  },
+  "settings": {
+    "engineActive": false,
+    "limiterThreshold": -2.5
+  },
+  "plazaMeta": {
+    "name": "Xiaomi 17 Pro 外放",
+    "author": "shi",
+    "device": "xiaomi17pro",
+    "tags": [],
+    "description": ""
+  }
+}
