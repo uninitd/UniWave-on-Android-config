@@ -1,0 +1,803 @@
+{
+  "version": 10,
+  "app": "SonicKeyframe",
+  "eqMode": "GRAPHIC",
+  "masterGain": -3,
+  "geqQFactor": 0.8500000238418579,
+  "linearGeq": false,
+  "volumeCalibration": {
+    "method": "manual_ranges",
+    "enabled": false,
+    "device": "",
+    "route": "",
+    "maxIndex": 0,
+    "regions": []
+  },
+  "equalLoudnessConfig": {
+    "method": "iso226_2023",
+    "enabled": false,
+    "referenceVolumePercent": 75,
+    "referencePhon": 80,
+    "strengthPercent": 100,
+    "attenuateAboveReference": false
+  },
+  "postEqConfig": {
+    "enabled": true,
+    "schemaVersion": 3,
+    "global": {
+      "mode": "GEQ",
+      "lastStandardMode": "GEQ",
+      "geq": {
+        "bands": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "q": 1,
+        "linear": false
+      },
+      "peq": [],
+      "dolbyAoGeq": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "left": {
+      "mode": "GEQ",
+      "lastStandardMode": "GEQ",
+      "geq": {
+        "bands": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "q": 1,
+        "linear": false
+      },
+      "peq": [],
+      "dolbyAoGeq": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "right": {
+      "mode": "GEQ",
+      "lastStandardMode": "GEQ",
+      "geq": {
+        "bands": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "q": 1,
+        "linear": false
+      },
+      "peq": [],
+      "dolbyAoGeq": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "applyReverbIrsEq": false,
+    "orbit": {
+      "enabled": false,
+      "periodSeconds": 12,
+      "strength": 0.6000000238418579,
+      "direction": "CLOCKWISE"
+    },
+    "speakerAdaptation": {
+      "enabled": false,
+      "deviceId": "",
+      "sourceId": "",
+      "sourceName": "",
+      "targetId": "",
+      "targetName": "",
+      "strength": 0.6000000238418579
+    },
+    "headphoneAdaptation": {
+      "enabled": false,
+      "sourceId": "",
+      "sourceName": "",
+      "targetId": "autoeq",
+      "targetName": "",
+      "strength": 1,
+      "preampDb": 0
+    },
+    "dolbyFactoryAoOverlay": true,
+    "lowCut": {
+      "enabled": true,
+      "cutoffHz": 75,
+      "slopeDbPerOct": 12
+    },
+    "splitOrientation": false,
+    "irsEqBands": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "graphicKeyframes": [
+    {
+      "volume": 20,
+      "preset": {
+        "id": "40b9cc45-25f2-4349-89c4-77ad84a96b1c",
+        "name": "Magic9 Pro Max Speaker Vol 20%",
+        "bands": [
+          {
+            "freq": 31,
+            "gain": -5,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 62,
+            "gain": -1,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 125,
+            "gain": 5,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 250,
+            "gain": 3,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 500,
+            "gain": -1,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 1000,
+            "gain": 0.5,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 2000,
+            "gain": 1.5,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 4000,
+            "gain": 1,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 8000,
+            "gain": -1,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 16000,
+            "gain": -2,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          }
+        ]
+      }
+    },
+    {
+      "volume": 50,
+      "preset": {
+        "id": "a7149fea-7de5-47d7-a63a-64ec7fcd717d",
+        "name": "Magic9 Pro Max Speaker Vol 50%",
+        "bands": [
+          {
+            "freq": 31,
+            "gain": -6,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 62,
+            "gain": -1.5,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 125,
+            "gain": 4.5,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 250,
+            "gain": 2.5,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 500,
+            "gain": -1,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 1000,
+            "gain": 0.5,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 2000,
+            "gain": 1.5,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 4000,
+            "gain": 1,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 8000,
+            "gain": -1.5,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 16000,
+            "gain": -2.5,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          }
+        ]
+      }
+    },
+    {
+      "volume": 80,
+      "preset": {
+        "id": "c90850cd-3aaf-497f-bd80-0e35ab18e155",
+        "name": "Magic9 Pro Max Speaker Vol 80%",
+        "bands": [
+          {
+            "freq": 31,
+            "gain": -8,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 62,
+            "gain": -2.5,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 125,
+            "gain": 3,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 250,
+            "gain": 1.5,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 500,
+            "gain": -1,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 1000,
+            "gain": 0,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 2000,
+            "gain": 1,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 4000,
+            "gain": 0.5,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 8000,
+            "gain": -2,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 16000,
+            "gain": -3,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          }
+        ]
+      }
+    },
+    {
+      "volume": 100,
+      "preset": {
+        "id": "6cc9f5e3-8c8e-4849-a58f-3959fd584489",
+        "name": "Magic9 Pro Max Speaker Vol 100%",
+        "bands": [
+          {
+            "freq": 31,
+            "gain": -10,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 62,
+            "gain": -3.5,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 125,
+            "gain": 2,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 250,
+            "gain": 1,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 500,
+            "gain": -1,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 1000,
+            "gain": 0,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 2000,
+            "gain": 0.5,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 4000,
+            "gain": 0,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 8000,
+            "gain": -2,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 16000,
+            "gain": -3,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          }
+        ]
+      }
+    }
+  ],
+  "parametricKeyframes": [],
+  "mbcConfig": {
+    "bands": [
+      {
+        "enabled": true,
+        "cutoff": 250,
+        "ratio": 2.5,
+        "preGain": 0,
+        "postGain": 1,
+        "threshold": -18,
+        "attack": 5,
+        "release": 100,
+        "knee": 0,
+        "noiseGate": -90,
+        "expander": 1
+      },
+      {
+        "enabled": true,
+        "cutoff": 2000,
+        "ratio": 1.5,
+        "preGain": 0,
+        "postGain": 0.5,
+        "threshold": -20,
+        "attack": 3,
+        "release": 60,
+        "knee": 0,
+        "noiseGate": -90,
+        "expander": 1
+      },
+      {
+        "enabled": false,
+        "cutoff": 8000,
+        "ratio": 1,
+        "preGain": 0,
+        "postGain": 0,
+        "threshold": -20,
+        "attack": 3,
+        "release": 60,
+        "knee": 0,
+        "noiseGate": -90,
+        "expander": 1
+      },
+      {
+        "enabled": false,
+        "cutoff": 20000,
+        "ratio": 1,
+        "preGain": 0,
+        "postGain": 0,
+        "threshold": -20,
+        "attack": 3,
+        "release": 60,
+        "knee": 0,
+        "noiseGate": -90,
+        "expander": 1
+      }
+    ]
+  },
+  "dapConfig": {
+    "globalBypassDp": true,
+    "vbEnabled": false,
+    "vbMode": 1,
+    "vbStrength": 0,
+    "vbHarmonics": 0,
+    "vbLowCutoff": 40,
+    "vbHighCutoff": 160,
+    "vbSlope": 0,
+    "vbBlend": 10,
+    "vbRolloff": 0,
+    "vbhg": [
+      -32,
+      -144,
+      -192,
+      -2080
+    ],
+    "vbStartVolume": 0,
+    "vbEndVolume": 100,
+    "bbEnabled": false,
+    "bbGain": 48,
+    "bbCutoff": 400,
+    "bbWidth": 19,
+    "deEnabled": false,
+    "deAmount": 6,
+    "deDucking": 0,
+    "surrEnabled": false,
+    "surrBoost": 64,
+    "surrDiffuse": 0,
+    "svm": 1,
+    "hvm": 1,
+    "aoEnabled": false,
+    "aoLinked": true,
+    "aoLeftBands": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "aoRightBands": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "dvlEnabled": false,
+    "dvlAmount": 7,
+    "dvlInTargetDb": -16,
+    "dvlOutTargetDb": -20,
+    "dvlCompEnabled": false,
+    "mbdrcEnabled": false,
+    "mbdrcBands": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "mbdrcProfile": 0,
+    "mbdrcAttackTime": 50,
+    "mbdrcReleaseTime": 60,
+    "dapLimiterEnabled": false,
+    "dapPeakLimiterDb": -0.5,
+    "dapVolmaxBoostDb": 0,
+    "dapRegulatorOverdriveDb": 0,
+    "regStressAmount": 0,
+    "preEqDirect": false,
+    "nativeGeqEnabled": false,
+    "nativeGeqBands": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "colorOsConfig": {
+    "enabled": false,
+    "vbEnabled": true,
+    "vbStrength": 3,
+    "vitrEnabled": false,
+    "vitrStrength": 70,
+    "deEnabled": false,
+    "deStrength": 60,
+    "dymEqEnabled": false,
+    "dymEqStrength": 50
+  },
+  "vivoConfig": {
+    "enabled": false,
+    "vbEnabled": true,
+    "vbStrength": 3,
+    "spEnabled": true,
+    "globalMediaEnabled": true,
+    "globalGameEnabled": true,
+    "dynamicSessionEnabled": true,
+    "enhanceEnabled": false,
+    "surround": 20,
+    "soundField": 25,
+    "voice": 10,
+    "footstep": 0,
+    "bass": 20
+  },
+  "bydSpeedEqConfig": {
+    "enabled": false,
+    "simulateSpeed": false,
+    "simulatedSpeedKmh": 0,
+    "qFactor": 0.8500000238418579,
+    "linearGeq": false,
+    "keyframes": []
+  },
+  "limiterConfig": {
+    "inUse": true,
+    "enabled": true,
+    "linkGroup": 0,
+    "attackTime": 1,
+    "releaseTime": 60,
+    "ratio": 10,
+    "threshold": -1,
+    "postGain": 0
+  },
+  "adspSpatialConfig": {
+    "enabled": false,
+    "preEqDirect": false,
+    "spatialProfile": 0,
+    "vbEnabled": false,
+    "beEnabled": false,
+    "stereoWidening": 0,
+    "dialogEnhancer": 0,
+    "volumeLeveler": false,
+    "ieqPreset": 2,
+    "ieqAmount": 0,
+    "geqBassDb": 0,
+    "geqMidDb": 0,
+    "geqTrebleDb": 0
+  },
+  "hapticConfig": {
+    "enabled": false,
+    "autoFollow": true,
+    "targetSessionId": -1,
+    "highCutHz": 140,
+    "delayMs": 0,
+    "inputMode": "PRIVILEGED_LOOPBACK",
+    "outputMode": "RICHTAP_DYNAMIC",
+    "triggerThresholdDb": -40,
+    "intensity": 1,
+    "richTapDoubleFreq": false,
+    "directBypassFilter": false
+  },
+  "portraitMonoConfig": {
+    "enabled": false,
+    "debounceMs": 350,
+    "onlyWhenPlaying": false
+  },
+  "reverbConfig": {
+    "enabled": false,
+    "autoFollow": true,
+    "targetSessionId": -1,
+    "roomLevel": -200,
+    "roomHFLevel": -100,
+    "decayTime": 2200,
+    "decayHFRatio": 850,
+    "reflectionsLevel": -800,
+    "reflectionsDelay": 15,
+    "reverbLevel": 0,
+    "reverbDelay": 20,
+    "diffusion": 1000,
+    "density": 1000,
+    "activePresetName": "默认出厂",
+    "lastImportedFileName": ""
+  },
+  "plazaMeta": {
+    "name": "magic9promax muse调音",
+    "author": "",
+    "device": "",
+    "tags": [],
+    "description": ""
+  }
+}
