@@ -1,0 +1,1584 @@
+{
+  "version": 10,
+  "app": "SonicKeyframe",
+  "eqMode": "GRAPHIC",
+  "masterGain": -0.016849994659423828,
+  "geqQFactor": 0.8500000238418579,
+  "linearGeq": false,
+  "volumeCalibration": {
+    "method": "manual_ranges",
+    "enabled": false,
+    "device": "",
+    "route": "",
+    "maxIndex": 0,
+    "regions": []
+  },
+  "equalLoudnessConfig": {
+    "method": "iso226_2023",
+    "enabled": true,
+    "referenceVolumePercent": 75,
+    "referencePhon": 80,
+    "strengthPercent": 100,
+    "attenuateAboveReference": true
+  },
+  "postEqConfig": {
+    "enabled": true,
+    "schemaVersion": 3,
+    "global": {
+      "mode": "GEQ",
+      "lastStandardMode": "GEQ",
+      "geq": {
+        "bands": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "q": 1,
+        "linear": false
+      },
+      "peq": [],
+      "dolbyAoGeq": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "left": {
+      "mode": "GEQ",
+      "lastStandardMode": "GEQ",
+      "geq": {
+        "bands": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "q": 1,
+        "linear": false
+      },
+      "peq": [],
+      "dolbyAoGeq": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "right": {
+      "mode": "GEQ",
+      "lastStandardMode": "GEQ",
+      "geq": {
+        "bands": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "q": 1,
+        "linear": false
+      },
+      "peq": [],
+      "dolbyAoGeq": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "applyReverbIrsEq": false,
+    "orbit": {
+      "enabled": false,
+      "periodSeconds": 12,
+      "strength": 0.6000000238418579,
+      "direction": "CLOCKWISE"
+    },
+    "speakerAdaptation": {
+      "enabled": false,
+      "deviceId": "",
+      "sourceId": "",
+      "sourceName": "",
+      "targetId": "",
+      "targetName": "",
+      "strength": 0.6000000238418579
+    },
+    "headphoneAdaptation": {
+      "enabled": false,
+      "sourceId": "",
+      "sourceName": "",
+      "targetId": "autoeq",
+      "targetName": "",
+      "strength": 1,
+      "preampDb": 0
+    },
+    "dolbyFactoryAoOverlay": true,
+    "lowCut": {
+      "enabled": false,
+      "cutoffHz": 80,
+      "slopeDbPerOct": 12
+    },
+    "splitOrientation": false,
+    "irsEqBands": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "graphicKeyframes": [
+    {
+      "volume": 0,
+      "preset": {
+        "id": "a6310990-da82-423d-8c17-e1307f020659",
+        "name": "Vol 0%",
+        "bands": [
+          {
+            "freq": 31,
+            "gain": 10.6875,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 62,
+            "gain": 9.479265213012695,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 125,
+            "gain": 6.9807209968566895,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 250,
+            "gain": 3.4467580318450928,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 500,
+            "gain": 2.3693766593933105,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 1000,
+            "gain": 0.3276726007461548,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 2000,
+            "gain": -3.718812942504883,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 4000,
+            "gain": -2.0245232582092285,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 8000,
+            "gain": -3.5945451259613037,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 16000,
+            "gain": -1.5317127704620361,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          }
+        ]
+      }
+    },
+    {
+      "volume": 30,
+      "preset": {
+        "id": "72ca7e9f-9fab-4852-b71d-de67bdd8791f",
+        "name": "Vol 30%",
+        "bands": [
+          {
+            "freq": 31,
+            "gain": 10.1875,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 62,
+            "gain": 8.966835975646973,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 125,
+            "gain": 6.783055305480957,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 250,
+            "gain": 3.2592580318450928,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 500,
+            "gain": 2.187553644180298,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 1000,
+            "gain": 0.3238794803619385,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 2000,
+            "gain": -3.718812942504883,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 4000,
+            "gain": -2.0245232582092285,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 8000,
+            "gain": -3.5945451259613037,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 16000,
+            "gain": -1.5317127704620361,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          }
+        ]
+      }
+    },
+    {
+      "volume": 50,
+      "preset": {
+        "id": "afbd6cd3-9933-4c2a-b752-afe8f8b60f38",
+        "name": "Vol 50%",
+        "bands": [
+          {
+            "freq": 31,
+            "gain": 7.625,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 62,
+            "gain": 7.399505138397217,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 125,
+            "gain": 5.508658409118652,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 250,
+            "gain": 2.460068464279175,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 500,
+            "gain": 1.7614073753356934,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 1000,
+            "gain": 0.14017260074615479,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 2000,
+            "gain": -4.281312942504883,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 4000,
+            "gain": -2.5245232582092285,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 8000,
+            "gain": -4.094545364379883,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 16000,
+            "gain": -2.031712770462036,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          }
+        ]
+      }
+    },
+    {
+      "volume": 75,
+      "preset": {
+        "id": "f80738de-211e-40de-ae78-3e6c470ceebd",
+        "name": "Vol 75%",
+        "bands": [
+          {
+            "freq": 31,
+            "gain": 5.3125,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 62,
+            "gain": 4.779688835144043,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 125,
+            "gain": 3.7322282791137695,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 250,
+            "gain": 1.4733790159225464,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 500,
+            "gain": 0.9659382700920105,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 1000,
+            "gain": -0.1799136996269226,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 2000,
+            "gain": -4.759000778198242,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 4000,
+            "gain": -3.0245232582092285,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 8000,
+            "gain": -4.594544887542725,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 16000,
+            "gain": -2.531712770462036,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          }
+        ]
+      }
+    },
+    {
+      "volume": 100,
+      "preset": {
+        "id": "9071f2a7-c079-40e0-8371-5f4bfbd3a099",
+        "name": "Vol 100%",
+        "bands": [
+          {
+            "freq": 31,
+            "gain": 3.1875,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 62,
+            "gain": 2.8373587131500244,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 125,
+            "gain": 2.4578311443328857,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 250,
+            "gain": 0.9733790159225464,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 500,
+            "gain": 0.48296913504600525,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 1000,
+            "gain": -0.1799136996269226,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 2000,
+            "gain": -5.299188613891602,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 4000,
+            "gain": -3.5245232582092285,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 8000,
+            "gain": -5.094544887542725,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          },
+          {
+            "freq": 16000,
+            "gain": -3.031712770462036,
+            "q": 0.8500000238418579,
+            "type": "PEAKING",
+            "enabled": true
+          }
+        ]
+      }
+    }
+  ],
+  "parametricKeyframes": [
+    {
+      "volume": 0,
+      "bands": [
+        {
+          "freq": 40.25779724121094,
+          "gain": 7.400000095367432,
+          "q": 1,
+          "type": "LOW_SHELF"
+        },
+        {
+          "freq": 56.69683837890625,
+          "gain": 6,
+          "q": 1.0408107741923882,
+          "type": "PEAKING"
+        },
+        {
+          "freq": 125.69507598876953,
+          "gain": 6,
+          "q": 0.4584060113052235,
+          "type": "PEAKING"
+        },
+        {
+          "freq": 234.71791076660156,
+          "gain": -1.2000000476837158,
+          "q": 1.4918246976412701,
+          "type": "PEAKING"
+        },
+        {
+          "freq": 535.5154418945312,
+          "gain": 1.2000000476837158,
+          "q": 0.8693582353988056,
+          "type": "PEAKING"
+        },
+        {
+          "freq": 1022.4287109375,
+          "gain": 0.15000000596046448,
+          "q": 1.0832870676749586,
+          "type": "PEAKING"
+        },
+        {
+          "freq": 2064.796875,
+          "gain": -3.4000000953674316,
+          "q": 1.127496851579375,
+          "type": "PEAKING"
+        },
+        {
+          "freq": 4022.242919921875,
+          "gain": -0.15000000596046448,
+          "q": 0.9999999999999997,
+          "type": "PEAKING"
+        },
+        {
+          "freq": 8224.912109375,
+          "gain": -3.4000000953674316,
+          "q": 0.8025187979624782,
+          "type": "PEAKING"
+        },
+        {
+          "freq": 13765.6416015625,
+          "gain": -1.100000023841858,
+          "q": 1,
+          "type": "HIGH_SHELF"
+        }
+      ]
+    },
+    {
+      "volume": 30,
+      "bands": [
+        {
+          "freq": 37.22490692138672,
+          "gain": 6.900000095367432,
+          "q": 1,
+          "type": "LOW_SHELF"
+        },
+        {
+          "freq": 52.53461837768555,
+          "gain": 5.849999904632568,
+          "q": 1.0618365465453596,
+          "type": "PEAKING"
+        },
+        {
+          "freq": 112.18875885009766,
+          "gain": 6,
+          "q": 0.4965853037914094,
+          "type": "PEAKING"
+        },
+        {
+          "freq": 243.1637420654297,
+          "gain": -0.30000001192092896,
+          "q": 1.1051709180756477,
+          "type": "PEAKING"
+        },
+        {
+          "freq": 521.2327880859375,
+          "gain": 0.8999999761581421,
+          "q": 0.980198673306755,
+          "type": "PEAKING"
+        },
+        {
+          "freq": 923.38232421875,
+          "gain": 0.6000000238418579,
+          "q": 0.8025187979624784,
+          "type": "PEAKING"
+        },
+        {
+          "freq": 2029.3250732421875,
+          "gain": -3.549999713897705,
+          "q": 1.1972173631218095,
+          "type": "PEAKING"
+        },
+        {
+          "freq": 3934.008544921875,
+          "gain": -0.45000001788139343,
+          "q": 1.0618365465453596,
+          "type": "PEAKING"
+        },
+        {
+          "freq": 8276.3818359375,
+          "gain": -3.3999996185302734,
+          "q": 0.8869204367171571,
+          "type": "PEAKING"
+        },
+        {
+          "freq": 13689.521484375,
+          "gain": -1.100000023841858,
+          "q": 1,
+          "type": "HIGH_SHELF"
+        }
+      ]
+    },
+    {
+      "volume": 50,
+      "bands": [
+        {
+          "freq": 39.37468338012695,
+          "gain": 6,
+          "q": 1,
+          "type": "LOW_SHELF"
+        },
+        {
+          "freq": 55.53004455566406,
+          "gain": 5.849999904632568,
+          "q": 1.2214027581601696,
+          "type": "PEAKING"
+        },
+        {
+          "freq": 120.9095458984375,
+          "gain": 4.800000190734863,
+          "q": 0.7710515858035661,
+          "type": "PEAKING"
+        },
+        {
+          "freq": 250,
+          "gain": 0,
+          "q": 1,
+          "type": "PEAKING"
+        },
+        {
+          "freq": 494.1428527832031,
+          "gain": 1.399999976158142,
+          "q": 0.835270211411272,
+          "type": "PEAKING"
+        },
+        {
+          "freq": 1011.1522216796875,
+          "gain": 0.15000000596046448,
+          "q": 1.1051709180756477,
+          "type": "PEAKING"
+        },
+        {
+          "freq": 1923.855224609375,
+          "gain": -3.4000000953674316,
+          "q": 1.5840739849944814,
+          "type": "PEAKING"
+        },
+        {
+          "freq": 3567.7138671875,
+          "gain": -1.7000000476837158,
+          "q": 0.8693582353988056,
+          "type": "PEAKING"
+        },
+        {
+          "freq": 8778.6552734375,
+          "gain": -3.8499999046325684,
+          "q": 0.9048374180359592,
+          "type": "PEAKING"
+        },
+        {
+          "freq": 13977.16796875,
+          "gain": -1.5499999523162842,
+          "q": 1,
+          "type": "HIGH_SHELF"
+        }
+      ]
+    },
+    {
+      "volume": 75,
+      "bands": [
+        {
+          "freq": 53.78739929199219,
+          "gain": 3.8499999046325684,
+          "q": 1,
+          "type": "LOW_SHELF"
+        },
+        {
+          "freq": 91.2780532836914,
+          "gain": 4.650000095367432,
+          "q": 0.7261490370736909,
+          "type": "PEAKING"
+        },
+        {
+          "freq": 125,
+          "gain": 0,
+          "q": 1,
+          "type": "PEAKING"
+        },
+        {
+          "freq": 265.17193603515625,
+          "gain": 0.45000001788139343,
+          "q": 0.8693582353988056,
+          "type": "PEAKING"
+        },
+        {
+          "freq": 560.5831909179688,
+          "gain": 0.75,
+          "q": 0.9048374180359594,
+          "type": "PEAKING"
+        },
+        {
+          "freq": 994.4702758789062,
+          "gain": 0.15000000596046448,
+          "q": 1.1051709180756477,
+          "type": "PEAKING"
+        },
+        {
+          "freq": 2077.71875,
+          "gain": -4.149999618530273,
+          "q": 1.1972173631218095,
+          "type": "PEAKING"
+        },
+        {
+          "freq": 3955.8837890625,
+          "gain": -0.45000001788139343,
+          "q": 1.0832870676749586,
+          "type": "PEAKING"
+        },
+        {
+          "freq": 8264.91796875,
+          "gain": -4.349999904632568,
+          "q": 0.7117703227626095,
+          "type": "PEAKING"
+        },
+        {
+          "freq": 13680.0361328125,
+          "gain": -1.850000023841858,
+          "q": 1,
+          "type": "HIGH_SHELF"
+        }
+      ]
+    },
+    {
+      "volume": 100,
+      "bands": [
+        {
+          "freq": 24.74725914001465,
+          "gain": 2.5,
+          "q": 1,
+          "type": "LOW_SHELF"
+        },
+        {
+          "freq": 43.65867233276367,
+          "gain": 3.0999999046325684,
+          "q": 0.8025187979624783,
+          "type": "PEAKING"
+        },
+        {
+          "freq": 129.677490234375,
+          "gain": 2,
+          "q": 0.8521437889662112,
+          "type": "PEAKING"
+        },
+        {
+          "freq": 250,
+          "gain": 0,
+          "q": 1,
+          "type": "PEAKING"
+        },
+        {
+          "freq": 500,
+          "gain": 0,
+          "q": 1,
+          "type": "PEAKING"
+        },
+        {
+          "freq": 1188.3831787109375,
+          "gain": 2,
+          "q": 0.6440364210831412,
+          "type": "PEAKING"
+        },
+        {
+          "freq": 1990.3197021484375,
+          "gain": -5.849999904632568,
+          "q": 0.8693582353988056,
+          "type": "PEAKING"
+        },
+        {
+          "freq": 4022.242919921875,
+          "gain": -0.15000000596046448,
+          "q": 1.1051709180756477,
+          "type": "PEAKING"
+        },
+        {
+          "freq": 8264.9189453125,
+          "gain": -4.949999809265137,
+          "q": 0.7557837414557251,
+          "type": "PEAKING"
+        },
+        {
+          "freq": 13324.4140625,
+          "gain": -2.1499996185302734,
+          "q": 1,
+          "type": "HIGH_SHELF"
+        }
+      ]
+    }
+  ],
+  "mbcConfig": {
+    "bands": [
+      {
+        "enabled": false,
+        "cutoff": 250,
+        "ratio": 1,
+        "preGain": 0,
+        "postGain": 0,
+        "threshold": -20,
+        "attack": 3,
+        "release": 60,
+        "knee": 0,
+        "noiseGate": -90,
+        "expander": 1
+      },
+      {
+        "enabled": false,
+        "cutoff": 2000,
+        "ratio": 1,
+        "preGain": 0,
+        "postGain": 0,
+        "threshold": -20,
+        "attack": 3,
+        "release": 60,
+        "knee": 0,
+        "noiseGate": -90,
+        "expander": 1
+      },
+      {
+        "enabled": false,
+        "cutoff": 8000,
+        "ratio": 1,
+        "preGain": 0,
+        "postGain": 0,
+        "threshold": -20,
+        "attack": 3,
+        "release": 60,
+        "knee": 0,
+        "noiseGate": -90,
+        "expander": 1
+      },
+      {
+        "enabled": false,
+        "cutoff": 20000,
+        "ratio": 1,
+        "preGain": 0,
+        "postGain": 0,
+        "threshold": -20,
+        "attack": 3,
+        "release": 60,
+        "knee": 0,
+        "noiseGate": -90,
+        "expander": 1
+      }
+    ],
+    "mode": "four_band",
+    "envelope": {
+      "enabled": true,
+      "threshold": {
+        "nodes": [
+          {
+            "f": 40,
+            "v": -17
+          },
+          {
+            "f": 90,
+            "v": -18
+          },
+          {
+            "f": 200,
+            "v": -19.5
+          },
+          {
+            "f": 450,
+            "v": -21
+          },
+          {
+            "f": 1000,
+            "v": -22
+          },
+          {
+            "f": 2200,
+            "v": -23.5
+          },
+          {
+            "f": 3800,
+            "v": -24.5
+          },
+          {
+            "f": 5500,
+            "v": -25
+          },
+          {
+            "f": 7500,
+            "v": -25.5
+          },
+          {
+            "f": 10000,
+            "v": -26
+          },
+          {
+            "f": 15000,
+            "v": -27
+          }
+        ]
+      },
+      "ratio": {
+        "nodes": [
+          {
+            "f": 40,
+            "v": 2
+          },
+          {
+            "f": 90,
+            "v": 2
+          },
+          {
+            "f": 200,
+            "v": 2
+          },
+          {
+            "f": 450,
+            "v": 2
+          },
+          {
+            "f": 1000,
+            "v": 2
+          },
+          {
+            "f": 2200,
+            "v": 2
+          },
+          {
+            "f": 3800,
+            "v": 2
+          },
+          {
+            "f": 5500,
+            "v": 2
+          },
+          {
+            "f": 7500,
+            "v": 2
+          },
+          {
+            "f": 10000,
+            "v": 2
+          },
+          {
+            "f": 15000,
+            "v": 2
+          }
+        ]
+      },
+      "attack": {
+        "nodes": [
+          {
+            "f": 40,
+            "v": 12
+          },
+          {
+            "f": 90,
+            "v": 9.5
+          },
+          {
+            "f": 200,
+            "v": 7.5
+          },
+          {
+            "f": 450,
+            "v": 6
+          },
+          {
+            "f": 1000,
+            "v": 5
+          },
+          {
+            "f": 2200,
+            "v": 3.799999952316284
+          },
+          {
+            "f": 3800,
+            "v": 3
+          },
+          {
+            "f": 5500,
+            "v": 2.4000000953674316
+          },
+          {
+            "f": 7500,
+            "v": 1.899999976158142
+          },
+          {
+            "f": 10000,
+            "v": 1.5
+          },
+          {
+            "f": 15000,
+            "v": 1
+          }
+        ]
+      },
+      "release": {
+        "nodes": [
+          {
+            "f": 40,
+            "v": 200
+          },
+          {
+            "f": 90,
+            "v": 175
+          },
+          {
+            "f": 200,
+            "v": 143
+          },
+          {
+            "f": 450,
+            "v": 115
+          },
+          {
+            "f": 1000,
+            "v": 92
+          },
+          {
+            "f": 2200,
+            "v": 74
+          },
+          {
+            "f": 3800,
+            "v": 61
+          },
+          {
+            "f": 5500,
+            "v": 52
+          },
+          {
+            "f": 7500,
+            "v": 45
+          },
+          {
+            "f": 10000,
+            "v": 38
+          },
+          {
+            "f": 15000,
+            "v": 32
+          }
+        ]
+      }
+    }
+  },
+  "dapConfig": {
+    "globalBypassDp": true,
+    "vbEnabled": false,
+    "vbMode": 1,
+    "vbStrength": 0,
+    "vbHarmonics": 0,
+    "vbLowCutoff": 40,
+    "vbHighCutoff": 160,
+    "vbSlope": 0,
+    "vbBlend": 10,
+    "vbRolloff": 0,
+    "vbhg": [
+      -32,
+      -144,
+      -192,
+      -2080
+    ],
+    "vbStartVolume": 0,
+    "vbEndVolume": 100,
+    "bbEnabled": false,
+    "bbGain": 48,
+    "bbCutoff": 400,
+    "bbWidth": 16,
+    "deEnabled": false,
+    "deAmount": 6,
+    "deDucking": 0,
+    "surrEnabled": true,
+    "surrBoost": 96,
+    "surrDiffuse": 0,
+    "svm": 1,
+    "hvm": 1,
+    "aoEnabled": false,
+    "aoLinked": true,
+    "aoLeftBands": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "aoRightBands": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "dvlEnabled": false,
+    "dvlAmount": 7,
+    "dvlInTargetDb": -20,
+    "dvlOutTargetDb": -20,
+    "dvlCompEnabled": false,
+    "mbdrcEnabled": false,
+    "mbdrcBands": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "mbdrcProfile": 0,
+    "mbdrcAttackTime": 50,
+    "mbdrcReleaseTime": 60,
+    "dapLimiterEnabled": false,
+    "dapPeakLimiterDb": -1.5,
+    "dapVolmaxBoostDb": 2.5,
+    "dapRegulatorOverdriveDb": 4,
+    "regStressAmount": 0,
+    "preEqDirect": true,
+    "preEqVisited": true,
+    "preEqKeyframes": {
+      "0": [
+        10,
+        6.75,
+        3.625,
+        3.125,
+        2.5,
+        1.75,
+        0.75,
+        0.5,
+        -0.9375,
+        -2.9375,
+        -3.375,
+        -2.5625,
+        -2.0625,
+        -2.1875,
+        -2.8125,
+        -3.375,
+        -3.3125,
+        -2.5,
+        -1.75,
+        -1.5
+      ],
+      "30": [
+        9.5,
+        6.5625,
+        3.4375,
+        2.9375,
+        2.3125,
+        1.625,
+        0.6875,
+        0.5,
+        -0.9375,
+        -2.9375,
+        -3.375,
+        -2.5625,
+        -2.0625,
+        -2.1875,
+        -2.8125,
+        -3.375,
+        -3.3125,
+        -2.5,
+        -1.75,
+        -1.5
+      ],
+      "50": [
+        7.5,
+        5.3125,
+        2.625,
+        2.25,
+        1.8125,
+        1.25,
+        0.5,
+        0.25,
+        -1.25,
+        -3.4375,
+        -3.875,
+        -3.0625,
+        -2.5625,
+        -2.6875,
+        -3.3125,
+        -3.875,
+        -3.8125,
+        -3,
+        -2.25,
+        -2
+      ],
+      "75": [
+        5,
+        3.625,
+        1.5625,
+        1.3125,
+        1,
+        0.625,
+        0.125,
+        0,
+        -1.625,
+        -3.875,
+        -4.375,
+        -3.5625,
+        -3.0625,
+        -3.1875,
+        -3.8125,
+        -4.375,
+        -4.3125,
+        -3.5,
+        -2.75,
+        -2.5
+      ],
+      "100": [
+        3,
+        2.375,
+        1.0625,
+        0.8125,
+        0.5,
+        0.3125,
+        0.0625,
+        -0.0625,
+        -1.8125,
+        -4.3125,
+        -4.875,
+        -4.0625,
+        -3.5625,
+        -3.6875,
+        -4.3125,
+        -4.875,
+        -4.8125,
+        -4,
+        -3.25,
+        -3
+      ]
+    },
+    "nativeGeqEnabled": false,
+    "nativeGeqBands": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "colorOsConfig": {
+    "enabled": false,
+    "vbEnabled": false,
+    "vbStrength": 3,
+    "vitrEnabled": false,
+    "vitrStrength": 70,
+    "deEnabled": false,
+    "deStrength": 60,
+    "dymEqEnabled": false,
+    "dymEqStrength": 50
+  },
+  "vivoConfig": {
+    "enabled": false,
+    "vbEnabled": false,
+    "vbStrength": 3,
+    "spEnabled": false,
+    "globalMediaEnabled": false,
+    "globalGameEnabled": false,
+    "dynamicSessionEnabled": false,
+    "enhanceEnabled": false,
+    "surround": 20,
+    "soundField": 25,
+    "voice": 10,
+    "footstep": 0,
+    "bass": 20
+  },
+  "bydSpeedEqConfig": {
+    "enabled": false,
+    "simulateSpeed": false,
+    "simulatedSpeedKmh": 0,
+    "qFactor": 0.8500000238418579,
+    "linearGeq": false,
+    "keyframes": []
+  },
+  "limiterConfig": {
+    "inUse": true,
+    "enabled": false,
+    "linkGroup": 0,
+    "attackTime": 0.10000000149011612,
+    "releaseTime": 40,
+    "ratio": 50,
+    "threshold": -0.5,
+    "postGain": 0
+  },
+  "adspSpatialConfig": {
+    "enabled": false,
+    "preEqDirect": true,
+    "preEqVisited": true,
+    "preEqKeyframes": {
+      "0": [
+        6,
+        3.6872332,
+        2.820629,
+        1.751152,
+        0.27230886,
+        -2.9995959,
+        -2.5621698,
+        -2.332504,
+        -3.3275924,
+        -1.75
+      ],
+      "30": [
+        6,
+        3.4997332,
+        2.633129,
+        1.626056,
+        0.27230886,
+        -2.9995959,
+        -2.5621698,
+        -2.332504,
+        -3.3275924,
+        -1.75
+      ],
+      "50": [
+        5.3125,
+        2.6248221,
+        2.0369403,
+        1.250864,
+        0.070444405,
+        -3.4459667,
+        -3.0621698,
+        -2.832504,
+        -3.8275924,
+        -2.25
+      ],
+      "75": [
+        3.625,
+        1.6248518,
+        1.1603144,
+        0.625576,
+        -0.24923782,
+        -3.9459667,
+        -3.5621698,
+        -3.332504,
+        -4.3275924,
+        -2.75
+      ],
+      "100": [
+        2.375,
+        1.0623814,
+        0.66031444,
+        0.312788,
+        -0.2707845,
+        -4.392338,
+        -4.06217,
+        -3.832504,
+        -4.8275924,
+        -3.25
+      ]
+    },
+    "spatialProfile": 0,
+    "vbEnabled": false,
+    "beEnabled": false,
+    "stereoWidening": 0,
+    "dialogEnhancer": 0,
+    "volumeLeveler": false,
+    "ieqPreset": 2,
+    "ieqAmount": 0,
+    "geqBassDb": 0,
+    "geqMidDb": 0,
+    "geqTrebleDb": 0
+  },
+  "hapticConfig": {
+    "enabled": false,
+    "autoFollow": false,
+    "targetSessionId": -1,
+    "highCutHz": 140,
+    "delayMs": 0,
+    "inputMode": "PRIVILEGED_LOOPBACK",
+    "outputMode": "RICHTAP_DYNAMIC",
+    "triggerThresholdDb": -40,
+    "intensity": 1,
+    "richTapDoubleFreq": false,
+    "directBypassFilter": false
+  },
+  "portraitMonoConfig": {
+    "enabled": false,
+    "debounceMs": 350,
+    "onlyWhenPlaying": false
+  },
+  "reverbConfig": {
+    "enabled": false,
+    "autoFollow": false,
+    "targetSessionId": 0,
+    "roomLevel": -100,
+    "roomHFLevel": -200,
+    "decayTime": 2800,
+    "decayHFRatio": 900,
+    "reflectionsLevel": -600,
+    "reflectionsDelay": 20,
+    "reverbLevel": 0,
+    "reverbDelay": 25,
+    "diffusion": 1000,
+    "density": 1000,
+    "activePresetName": "音乐大厅",
+    "lastImportedFileName": ""
+  },
+  "settings": {
+    "engineActive": false,
+    "limiterThreshold": -0.5
+  },
+  "plazaMeta": {
+    "name": "Xiaomi 14",
+    "author": "白宁_宁",
+    "device": "Xiaomi 14",
+    "tags": [],
+    "description": ""
+  }
+}
